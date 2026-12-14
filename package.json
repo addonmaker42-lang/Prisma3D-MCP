@@ -1,0 +1,26 @@
+{
+  "name": "prisma3d-mcp",
+  "version": "0.1.0",
+  "description": "MCP server untuk workflow Prisma3D: inspeksi .prisma, pemrosesan GLB/glTF/OBJ",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js --http",
+    "stdio": "node src/index.js --stdio",
+    "test": "node test/smoke.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "jszip": "^3.10.2",
+    "zod": "^4.6.7"
+  },
+  "type": "module",
+  "bin": {
+    "prisma3d-mcp": "src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
