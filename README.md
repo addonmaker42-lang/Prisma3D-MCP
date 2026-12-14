@@ -81,3 +81,5 @@ Semua tool "scene/material/animasi/kamera/lampu" bekerja pada **file GLB/glTF**,
 - Animasi: hanya interpolasi LINEAR yang bisa diedit; `CUBICSPLINE` ditolak.
 - Duplikasi node ber-skin dan accessor sparse belum didukung (ditolak dengan pesan jelas).
 - `prisma_import_model` tidak memasukkan apa pun ke dalam Prisma3D.
+
+- end.
